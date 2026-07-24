@@ -133,17 +133,13 @@ Currently exploring Embedded Systems, Automation, Power Electronics, and Web Dev
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=mokshdaphalak&theme=tokyonight)](https://git.io/streak-stats)
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mokshdaphalak&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mokshdaphalak&layout=compact&theme=tokyonight)
 
 ---
 
 ## 🐍 Contribution Snake
 
-![Snake animation](https://github.com/mokshdaphalak/mokshdaphalak/blob/output/github-contribution-grid-snake.svg)
+![Snake animation] C:\Users\Lenovo\mokshdaphalak\github-user-contribution-mokshda.svg
 
 ---
 
