@@ -133,7 +133,9 @@ Currently exploring Embedded Systems, Automation, Power Electronics, and Web Dev
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=mokshdaphalak&theme=tokyonight)](https://git.io/streak-stats)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mokshdaphalak&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mokshdaphalak&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+</p>
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mokshdaphalak&layout=compact&theme=tokyonight)
 
