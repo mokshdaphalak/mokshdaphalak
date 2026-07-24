@@ -136,10 +136,9 @@ Currently exploring Embedded Systems, Automation, Power Electronics, and Web Dev
 
 
 ---
-
 ## 🐍 Contribution Snake
 
-![Snake animation] C:\Users\Lenovo\mokshdaphalak\github-user-contribution-mokshda.svg
+![Snake animation](./github-user-contribution-mokshda.svg)
 
 ---
 
